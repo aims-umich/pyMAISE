@@ -62,12 +62,11 @@ setup(
         "Source Code": "https://github.com/aims-umich/pyMAISE",
     },
     license="Apache 2.0",
+    python_requires=">=3.11,<3.14",
     classifiers=[
-        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License",
         "Programming Language :: Python :: 3.13",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.11",
-        "Programming Language :: Python :: 3.10",
-        "Programming Language :: Python :: 3.9",
     ],
 )

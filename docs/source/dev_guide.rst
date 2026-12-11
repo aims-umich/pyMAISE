@@ -8,7 +8,7 @@ Dev Guide
 Prerequisites
 -------------
 
-pyMAISE currently supports Python 3.9, 3.10, and 3.11.
+pyMAISE currently supports Python 3.11, 3.12, and 3.13.
 
 .. admonition:: Required
    :class: error
@@ -128,4 +128,4 @@ Run the following to run the pyMAISE regression and unit test suite:
 
    pytest
 
-Run the tests before each push. These tests are also run within the continuous integration in GitHub Actions with each push to a pull request, testing Python 3.9, 3.10, and 3.11.
+Run the tests before each push. These tests are also run within the continuous integration in GitHub Actions with each push to a pull request, testing Python 3.11, 3.12, and 3.13.

@@ -8,7 +8,7 @@
  Prerequisites
 ***************
 
-pyMAISE currently supports Python 3.9, 3.10, and 3.11. Below are the required
+pyMAISE currently supports Python 3.11, 3.12, and 3.13. Below are the required
 and optional dependencies for pyMAISE. There is no need to install these yourself as
 pyMAISE will also install all needed dependencies.
 
