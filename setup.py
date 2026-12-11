@@ -20,7 +20,9 @@ setup(
     install_requires=[
         "pandas>=3",
         "numpy>=2.1",
-        "scikit-learn",
+        # scikit-learn 1.10 adds n_jobs to GaussianProcessRegressor, which breaks
+        # scikit-optimize 0.9.0's BayesSearchCV
+        "scikit-learn<1.10",
         "scikit-optimize==0.9.0",
         "torch",
         "captum>=0.7.0",
